@@ -1,0 +1,35 @@
+Copyright (c) 2026 Ömer Düğme. Tüm hakları saklıdır, aşağıdaki lisans kapsamında verilen haklar hariç.
+
+=====================================================================
+1) Ömer Düğme'nin özgün çalışmaları
+=====================================================================
+
+Kapsam: Eskiz adı ve paketi; tasarım ilkeleri (tasarim-ilkeleri.md); portfolyo, pm-designer-training-research, calisma-tarzi, ux-brief-analizi, cozum-yollari-wf,
+ui-tasarim-figma, uzman-analizi, figma-dosya-yonetimi, prototip,
+site-kopyalama skill'leri; tasarım ilkeleri şablonu; README; ve
+Ömer Düğme'nin uyarlama ve yükleyici skill'lere eklediği metinler.
+
+Lisans: Creative Commons Atıf-GayriTicari-Türetilemez 4.0 Uluslararası
+(CC BY-NC-ND 4.0)
+https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode.tr
+
+Özetle:
+- Kullanabilirsin: Kendi işinde, Claude ile, kişisel ya da kurum içi.
+- Paylaşabilirsin: Değiştirmeden, yazar adı (Ömer Düğme) ve bu
+  repo'nun linkiyle birlikte.
+- Yapamazsın: Değiştirilmiş ya da yeniden adlandırılmış bir sürümünü
+  yayınlamak, paylaşmak ya da başka bir ad altında dağıtmak.
+- Yapamazsın: Ücretli bir ürün, paket ya da hizmet olarak satmak.
+- Yazar adını, bu lisans notunu ve skill dosyalarındaki
+  "Yazar: Ömer Düğme" satırını kaldıramazsın.
+
+Ticari kullanım ya da uyarlama izni için Ömer Düğme ile iletişime geç.
+
+=====================================================================
+2) Başkalarının açık kaynak çalışmaları
+=====================================================================
+
+Bu repo, kendi lisansları geçerli olan üçüncü taraf skill'ler de içerir
+(çoğu MIT). Bu dosyalar o lisanslarla dağıtılır; yazarları ve lisansları
+CREDITS.md dosyasında listelenmiştir. Bölüm 1'deki lisans bu dosyalara
+uygulanmaz.
