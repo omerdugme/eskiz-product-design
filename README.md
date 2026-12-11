@@ -17,6 +17,18 @@ Yazar: **Ömer Düğme** ([@thedugme](https://github.com/thedugme)) · Digital P
 | **Eğitim** | PM–tasarımcı eğitimi için linklerden atölyeye taşınabilir içgörü | pm-designer-training-research |
 | **İçerik araştırma** | Video trendleri, transkript analizi, kanalların en iyi videoları | trend-kesfi, transkript-analizi, outlier-video-bulucu |
 
+## Hızlı kurulum
+
+Claude'da **Plugins** sayfasından şunları kur, ardından Figma ve Firecrawl'a kendi hesabınla giriş yap:
+
+| | Ne | Türü |
+|---|---|---|
+| ✅ Zorunlu | **Eskiz** | Bu plugin |
+| ✅ Zorunlu | **Figma** | Plugin (connector + skill'ler) |
+| ✅ Zorunlu | **Firecrawl** | Plugin (connector + skill'ler) |
+| ⭐ Önerilen | **Design** (Anthropic) | Plugin: handoff, erişilebilirlik ve kritik |
+| ➕ İsteğe bağlı | Google Drive, Gmail, Slack | Connector: brief'ler oradaysa |
+
 ## Kurulum
 
 ### Claude uygulaması (claude.ai / masaüstü)
