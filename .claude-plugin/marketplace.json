@@ -2,21 +2,21 @@
   "name": "eskiz",
   "owner": {
     "name": "Ömer Düğme",
-    "url": "https://github.com/thedugme"
+    "url": "https://github.com/omerdugme"
   },
   "metadata": {
     "description": "Eskiz: Ömer Düğme'nin ürün tasarımı skill'leri. Brief'ten Figma'ya fazlı akış, prototip, site kopyalama, portfolyo, Figma design system, UI kalitesi, tasarım ilkeleri, içerik araştırma ve eğitim.",
-    "version": "0.1.1"
+    "version": "0.1.2"
   },
   "plugins": [
     {
       "name": "eskiz",
       "source": "./",
       "description": "Eskiz: Ömer Düğme'nin ürün tasarımı skill'leri. Brief'ten Figma'ya fazlı akış, prototip, site kopyalama, portfolyo, Figma design system, UI kalitesi, tasarım ilkeleri, içerik araştırma ve eğitim.",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "author": {
         "name": "Ömer Düğme",
-        "url": "https://github.com/thedugme"
+        "url": "https://github.com/omerdugme"
       }
     }
   ]

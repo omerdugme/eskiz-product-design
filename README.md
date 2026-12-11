@@ -2,7 +2,7 @@
 
 **Claude için ürün tasarımı skill'leri.** Brief'ten Figma'ya fazlı tasarım akışı, prototip, portfolyo, design system, UI kalitesi ve analizlerden çıkmış ~200 tasarım ilkesi. Tek plugin, tek kurulum.
 
-Yazar: **Ömer Düğme** ([@thedugme](https://github.com/thedugme)) · Digital Product Designer, UI/UX Designer
+Yazar: **Ömer Düğme** ([@omerdugme](https://github.com/omerdugme)) · Digital Product Designer, UI/UX Designer
 
 ## İçindekiler
 
@@ -38,7 +38,7 @@ Claude'da **Plugins** sayfasından şunları kur, ardından Figma ve Firecrawl'a
 ### Claude Code
 
 ```
-/plugin marketplace add thedugme/eskiz-product-design
+/plugin marketplace add omerdugme/eskiz-product-design
 /plugin install eskiz@eskiz
 ```
 

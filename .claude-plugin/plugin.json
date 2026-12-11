@@ -1,13 +1,13 @@
 {
   "name": "eskiz",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Eskiz: Ömer Düğme'nin ürün tasarımı skill'leri. Brief'ten Figma'ya fazlı akış, prototip, site kopyalama, portfolyo, Figma design system, UI kalitesi, tasarım ilkeleri, içerik araştırma ve eğitim.",
   "author": {
     "name": "Ömer Düğme",
-    "url": "https://github.com/thedugme"
+    "url": "https://github.com/omerdugme"
   },
-  "homepage": "https://github.com/thedugme/eskiz-product-design",
-  "repository": "https://github.com/thedugme/eskiz-product-design",
+  "homepage": "https://github.com/omerdugme/eskiz-product-design",
+  "repository": "https://github.com/omerdugme/eskiz-product-design",
   "license": "SEE LICENSE IN LICENSE",
   "keywords": [
     "design",
