@@ -1,7 +1,7 @@
 {
   "name": "eskiz",
-  "version": "0.1.2",
-  "description": "Eskiz: Ömer Düğme'nin ürün tasarımı skill'leri. Brief'ten Figma'ya fazlı akış, prototip, site kopyalama, portfolyo, Figma design system, UI kalitesi, tasarım ilkeleri, içerik araştırma ve eğitim.",
+  "version": "0.2.0",
+  "description": "Eskiz: Claude skills for UX/UI and product designers by Ömer Düğme. Brief → wireframe → Figma, clickable prototypes, design systems, heuristic analysis and ~200 design principles from real audits.",
   "author": {
     "name": "Ömer Düğme",
     "url": "https://github.com/omerdugme"
@@ -16,6 +16,7 @@
     "figma",
     "product-design",
     "prototype",
-    "turkce"
+    "heuristic-evaluation",
+    "design-system"
   ]
 }

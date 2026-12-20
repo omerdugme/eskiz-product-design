@@ -1,39 +1,41 @@
 # Eskiz
 
-**Claude için ürün tasarımı skill'leri.** Brief'ten Figma'ya fazlı tasarım akışı, prototip, portfolyo, design system, UI kalitesi ve analizlerden çıkmış ~200 tasarım ilkesi. Tek plugin, tek kurulum.
+**Claude skills for UX/UI and product designers.** A phased workflow from brief to Figma, plus prototyping, portfolio, design systems, UI quality checks and ~200 design principles drawn from real audits. One plugin, one install.
 
-Yazar: **Ömer Düğme** ([@omerdugme](https://github.com/omerdugme)) · Digital Product Designer, UI/UX Designer
+By **Ömer Düğme** ([@omerdugme](https://github.com/omerdugme)) · Digital Product Designer, UI/UX Designer
 
-## İçindekiler
+> **Language:** The skills are written in Turkish and Claude replies in Turkish by default. Ask in English and it will answer in English.
 
-| Alan | Ne yapar | Skill'ler |
+## What's inside
+
+| Area | What it does | Skills |
 |---|---|---|
-| **UX akışı** | Brief → çözüm yolları → wireframe → Figma'da UI. Mevcut ürün için uzman analizi. | calisma-tarzi, ux-brief-analizi, cozum-yollari-wf, ui-tasarim-figma, uzman-analizi |
-| **Tasarım ilkeleri** | Uzman analizleri ve kullanıcı testlerinden çıkmış ~200 kural; wireframe ve UI kararları bunlara göre kontrol edilir | calisma-tarzi içinde |
-| **Prototip** | Tıklanabilir kod prototipi, site kopyalama, portfolyo yapma ve değerlendirme | prototip, site-kopyalama, portfolyo |
-| **Figma ve design system** | Dosya denetimi, isimlendirme, variable/token, renk paleti, tipografi | figma-dosya-yonetimi, better-colors, better-typography |
-| **UI kalitesi** | Apple HIG, UI cilası, animasyon, web arayüz kuralları, landing page yönü, diyagram | apple-design, make-interfaces-feel-better, emil-design-eng, web-design-guidelines, design-taste-frontend, diagram-design |
-| **Düşünme araçları** | Fikri netleştirme, planı sorgulama, paydaşa soru formu, kod disiplini | idea-refine, interview-me, grilling, to-questionnaire, karpathy-guidelines |
-| **Eğitim** | PM–tasarımcı eğitimi için linklerden atölyeye taşınabilir içgörü | pm-designer-training-research |
-| **İçerik araştırma** | Video trendleri, transkript analizi, kanalların en iyi videoları | trend-kesfi, transkript-analizi, outlier-video-bulucu |
+| **UX workflow** | Brief → solution options → wireframes → UI in Figma. Heuristic evaluation for existing products. | calisma-tarzi, ux-brief-analizi, cozum-yollari-wf, ui-tasarim-figma, uzman-analizi |
+| **Design principles** | ~200 rules from expert reviews and user tests; wireframes and UI are checked against them | inside calisma-tarzi |
+| **Prototyping** | Clickable code prototypes, recreating a site's visual system, building and reviewing portfolios | prototip, site-kopyalama, portfolyo |
+| **Figma & design systems** | File audits, naming, variables/tokens, color palettes, typography | figma-dosya-yonetimi, better-colors, better-typography |
+| **UI quality** | Apple HIG, UI polish, motion, web interface guidelines, landing page direction, diagrams | apple-design, make-interfaces-feel-better, emil-design-eng, web-design-guidelines, design-taste-frontend, diagram-design |
+| **Thinking tools** | Refining ideas, stress-testing plans, stakeholder questionnaires, coding discipline | idea-refine, interview-me, grilling, to-questionnaire, karpathy-guidelines |
+| **Training** | Turning articles into workshop material for PM–designer collaboration training | pm-designer-training-research |
+| **Content research** | Video trends, transcript analysis, a channel's best-performing videos | trend-kesfi, transkript-analizi, outlier-video-bulucu |
 
-## Hızlı kurulum
+## Quick setup
 
-Claude'da **Plugins** sayfasından şunları kur, ardından Figma ve Firecrawl'a kendi hesabınla giriş yap:
+Install these from the **Plugins** page in Claude, then sign in to Figma and Firecrawl with your own accounts:
 
-| | Ne | Türü |
+| | What | Type |
 |---|---|---|
-| ✅ Zorunlu | **Eskiz** | Bu plugin |
-| ✅ Zorunlu | **Figma** | Plugin (connector + skill'ler) |
-| ✅ Zorunlu | **Firecrawl** | Plugin (connector + skill'ler) |
-| ⭐ Önerilen | **Design** (Anthropic) | Plugin: handoff, erişilebilirlik ve kritik |
-| ➕ İsteğe bağlı | Google Drive, Gmail, Slack | Connector: brief'ler oradaysa |
+| ✅ Required | **Eskiz** | This plugin |
+| ✅ Required | **Figma** | Plugin (connector + skills) |
+| ✅ Required | **Firecrawl** | Plugin (connector + skills) |
+| ⭐ Recommended | **Design** (Anthropic) | Plugin: handoff, accessibility and critique |
+| ➕ Optional | Google Drive, Gmail, Slack | Connectors: if your briefs live there |
 
-## Kurulum
+## Install
 
-### Claude uygulaması (claude.ai / masaüstü)
+### Claude app (claude.ai / desktop)
 
-`releases` sayfasındaki `eskiz.plugin` dosyasını indirip uygulamada aç ve kur. Tek bir skill istersen `skills/<skill>` klasörünü zip'leyip Ayarlar → Skills'ten yükleyebilirsin.
+Download `eskiz.plugin` from the **Releases** page, open it in the app and install. For a single skill, zip its `skills/<skill>` folder and upload it under Settings → Skills.
 
 ### Claude Code
 
@@ -42,93 +44,93 @@ Claude'da **Plugins** sayfasından şunları kur, ardından Figma ve Firecrawl'a
 /plugin install eskiz@eskiz
 ```
 
-## Gerekenler
+## Requirements
 
-Skill'ler aşağıdaki bağlantılarla birebir aynı sonucu verir. Her biri kendi hesabınla bağlanır.
+The skills give the same results only with these connections. Each one uses your own account.
 
-| Gereken | Hangi skill'ler için | Nasıl |
+| Needed | For which skills | How |
 |---|---|---|
-| **Figma connector** ve **Figma plugin'i** (figma-use, figma-generate-design, figma-generate-library) | ui-tasarim-figma, figma-dosya-yonetimi, uzman-analizi | Claude'da Connectors'tan Figma'yı bağla; Figma plugin'ini kur |
-| **Firecrawl connector** ve **Firecrawl plugin'i** | içerik araştırma, site-kopyalama, uzman-analizi (benchmark) | Connectors'tan Firecrawl'ı bağla |
-| **Docs ve Design artifact'ları** | UX akışı (her faz sağda doküman ya da tuval olarak açılır) | Claude uygulamasında hazır gelir; planına bağlı |
-| **Tarayıcı** (Claude in Chrome ya da masaüstü uygulamasının tarayıcısı) | uzman-analizi (canlı siteyi gezme) | Chrome eklentisi ya da Claude masaüstü uygulaması |
-| **İnternet erişimi (GitHub)** | better-colors, better-typography, diagram-design | Bu skill'ler kaynaklarını her kullanımda GitHub'dan sabit bir sürümle çeker |
+| **Figma connector** and **Figma plugin** (figma-use, figma-generate-design, figma-generate-library) | ui-tasarim-figma, figma-dosya-yonetimi, uzman-analizi | Connect Figma in Claude and install the Figma plugin |
+| **Firecrawl connector** and **Firecrawl plugin** | content research, site-kopyalama, uzman-analizi (benchmark) | Connect Firecrawl in Claude |
+| **Docs and Design artifacts** | UX workflow (each phase opens as a doc or canvas on the right) | Built into the Claude app; depends on your plan |
+| **A browser** (Claude in Chrome or the desktop app's browser) | uzman-analizi (browsing the live site) | Chrome extension or Claude desktop app |
+| **Internet access (GitHub)** | better-colors, better-typography, diagram-design | These skills fetch their sources from GitHub at a pinned version |
 
-Bir bağlantı yoksa skill çalışmaya devam eder, ama o adımı atlar ya da senden ekran görüntüsü ister.
+Without a connection, a skill still runs but skips that step or asks you for a screenshot.
 
-## Kullandığım her şey
+## Everything I use
 
-Birebir aynı ortamı kurmak için Eskiz'e ek olarak aşağıdakiler gerekir. Bunlar başkalarına ait ya da Claude'da hazır geldiği için repo'ya konmadı; kendi yerlerinden kurulur.
+To match my setup exactly, you also need the items below. They belong to others or ship with Claude, so they are not in this repo; install them from their own sources.
 
-### Claude'un plugin dizininden kurulacak plugin'ler
+### Plugins from Claude's directory
 
-| Plugin | Ne için | Kullanan skill'ler |
+| Plugin | What for | Used by |
 |---|---|---|
-| **Figma** | Figma'ya çizim, design system, kod ↔ tasarım (figma-use, figma-generate-design, figma-generate-library, figma-design-to-code…) | ui-tasarim-figma, figma-dosya-yonetimi, prototip |
-| **Firecrawl** | Web arama, sayfa okuma, site tasarım sistemi çıkarma, video transkripti | içerik araştırma, site-kopyalama, uzman-analizi |
-| **Design** (Anthropic) | Tasarım kritiği, erişilebilirlik denetimi, UX metni, araştırma sentezi, handoff | Faz 5 · Handoff (design-handoff) |
-| **Playwright** | Tarayıcı otomasyonu ve ekran görüntüsü | uzman-analizi, prototip kontrolü |
+| **Figma** | Drawing in Figma, design systems, code ↔ design (figma-use, figma-generate-design, figma-generate-library, figma-design-to-code…) | ui-tasarim-figma, figma-dosya-yonetimi, prototip |
+| **Firecrawl** | Web search, reading pages, extracting a site's design system, video transcripts | content research, site-kopyalama, uzman-analizi |
+| **Design** (Anthropic) | Design critique, accessibility audit, UX copy, research synthesis, handoff | Phase 5 · Handoff (design-handoff) |
+| **Playwright** | Browser automation and screenshots | uzman-analizi, prototype checks |
 
-### Bağlantılar (Connectors)
+### Connectors
 
-Her biri kendi hesabınla bağlanır.
+Each one uses your own account.
 
-| Bağlantı | Ne için |
+| Connector | What for |
 |---|---|
-| **Figma** | Dosya okuma ve yazma — zorunlu (Faz 4, Figma araçları) |
-| **Firecrawl** | Web araştırması — içerik ve analiz skill'leri için |
-| **Framer** | Site yapımı ve yayınlama |
-| **Google Drive, Docs, Sheets, Slides** | Brief, rapor ve sunum dosyalarını okuma ve düzenleme |
-| **Gmail, Google Calendar** | Talep ve toplantı bilgisi |
-| **Slack** | Talep ve geri bildirim takibi |
-| **PostHog** | Ürün analitiği; uzman analizinde veriyle destek |
+| **Figma** | Reading and writing files — required (Phase 4, Figma tools) |
+| **Firecrawl** | Web research — for content and analysis skills |
+| **Framer** | Building and publishing sites |
+| **Google Drive, Docs, Sheets, Slides** | Reading and editing briefs, reports and decks |
+| **Gmail, Google Calendar** | Request and meeting context |
+| **Slack** | Tracking requests and feedback |
+| **PostHog** | Product analytics; data to back up expert reviews |
 
-### Claude'da hazır gelenler
+### Built into Claude
 
-Ayrıca kurulmaz, ama açık olmaları gerekir:
+Nothing to install, but they need to be turned on:
 
-- **Artifact türleri:** Docs (her fazın dokümanı), Design tuvali (wireframe), Slides, Sheets
-- **Dosya skill'leri:** docx, pptx, xlsx, pdf
-- **Araştırma:** deep-research, web araması
-- **Tarayıcı:** Claude in Chrome ya da Claude masaüstü uygulamasının tarayıcısı (canlı site incelemesi)
-- **Bilgisayar kullanımı:** Claude masaüstü uygulaması üzerinden
-- **Diğer:** video-making, skill-creator, google-workspace
+- **Artifact types:** Docs (each phase's document), Design canvas (wireframes), Slides, Sheets
+- **File skills:** docx, pptx, xlsx, pdf
+- **Research:** deep-research, web search
+- **Browser:** Claude in Chrome or the Claude desktop app's browser (live site reviews)
+- **Computer use:** via the Claude desktop app
+- **Other:** video-making, skill-creator, google-workspace
 
-### Claude dışında kullandığım araçlar
+### Tools outside Claude
 
-- **Figma:** ana tasarım aracı
-- **Gemini:** görsel üretimi ve render
-- **Kodla render:** HTML/CSS, canvas, Lottie JSON animasyonları
+- **Figma:** main design tool
+- **Gemini:** image generation and rendering
+- **Code-based rendering:** HTML/CSS, canvas, Lottie JSON animations
 
-## Nasıl kullanılır
+## How to use
 
-Normal konuşur gibi iste; uygun skill kendiliğinden devreye girer:
+Just ask; the right skill kicks in on its own:
 
-- "Bu brief'i analiz et" → Faz 1
-- "Onaylıyorum, devam" → Faz 2 çözüm yolları, sonra wireframe
-- "Wireframe'leri şu Figma dosyasına çiz: <link>" → Faz 4
-- "Şu sitenin mobil web'ine uzman analizi yap: <url>"
-- "Wireframe'leri tıklanabilir prototip yap"
-- "Şu sitenin stiliyle bir landing page kur: <url>"
-- "Bu dosyayı denetle" / "Şu marka rengiyle palet kur"
-- "Seyahat nişinde bu ay ne trend?"
-- "Bu planı grill et" / "Bunu PM'e soru formu yap"
-- "Bu linklerden eğitime ne alırım?"
+- "Analyze this brief" → Phase 1
+- "Approved, continue" → Phase 2 solution options, then wireframes
+- "Draw the wireframes in this Figma file: <link>" → Phase 4
+- "Run an expert review of this site's mobile web: <url>"
+- "Turn the wireframes into a clickable prototype"
+- "Build a landing page in the style of this site: <url>"
+- "Audit this file" / "Build a palette from this brand color"
+- "What's trending in the travel niche this month?"
+- "Grill this plan" / "Turn this into a questionnaire for the PM"
+- "What can I use from these links for my training?"
 
-Her faz sonunda Claude durur ve onay ister. Ton kısa ve karar veren; belirsiz noktalarda soru sormak yerine `[VARSAYIM]` ile işaretleyip devam eder. Kurallar `calisma-tarzi` skill'inde.
+Claude stops for approval at the end of each phase. The tone is short and decisive: instead of asking about every unclear point, it marks assumptions with `[VARSAYIM]` and keeps going. The rules live in the `calisma-tarzi` skill.
 
-## Tasarım ilkeleri
+## Design principles
 
-`skills/calisma-tarzi/references/tasarim-ilkeleri.md`: e-ticaret ve sigorta alanındaki 3 uzman analizi ve 1 kullanıcı testinden (9 katılımcı) çıkmış ~200 kural. Nielsen'in 10 heuristiğine göre etiketli, ekran tiplerine göre bölümlenmiş; birden fazla çalışmada tekrar edenler ★ ile işaretli. Müşteri adları anonimleştirildi.
+`skills/calisma-tarzi/references/tasarim-ilkeleri.md`: ~200 rules from 3 expert reviews and 1 user test (9 participants) in e-commerce and insurance. Tagged by Nielsen's 10 heuristics, grouped by screen type; rules that came up in more than one study are marked ★. Client names have been anonymized.
 
-Wireframe ve UI kararları bu kurallara göre kontrol edilir. Kendi projende kural biriktirmek istersen dosyayı projene kopyala; uzman analizi yeni bulguları o kopyaya ekler.
+Wireframes and UI decisions are checked against these rules. To grow your own rule set, copy the file into your project; the expert review skill adds new findings to that copy.
 
-## Lisans
+## License
 
-© 2026 Ömer Düğme. Özgün skill'ler **CC BY-NC-ND 4.0** ile lisanslıdır:
+© 2026 Ömer Düğme. The original skills are licensed under **CC BY-NC-ND 4.0**:
 
-- Kullanabilirsin, değiştirmeden ve yazar adıyla paylaşabilirsin.
-- Değiştirilmiş ya da yeniden adlandırılmış bir sürümü yayınlayamaz, satamazsın.
-- "Yazar: Ömer Düğme" satırını ve lisans notunu kaldıramazsın.
+- You may use them and share them unchanged, with the author's name.
+- You may not publish or sell a modified or renamed version.
+- You may not remove the "Yazar: Ömer Düğme" line or the license notice.
 
-Ayrıntılar `LICENSE` dosyasında. Pakete dahil edilen başkalarının açık kaynak skill'leri kendi lisanslarıyla geçerlidir (`CREDITS.md`).
+See `LICENSE` for details. Third-party open-source skills included in the package keep their own licenses (`CREDITS.md`).

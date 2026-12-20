@@ -12,6 +12,7 @@ Dil: Türkçe. Kısa ve karar veren.
 
 ## Araçlar
 
+- Önce hazır kaynağa bak: [awesome-design-md](https://github.com/voltagent/awesome-design-md) (MIT) ~84 tanınmış ürün ve markanın DESIGN.md dosyasını tutuyor (Linear, Stripe, Notion, Vercel, Airbnb…). İstenen site oradaysa o dosyadan başla; renk ve fontları canlı siteden doğrula, çünkü dosya sitenin eski hâlini yansıtabilir.
 - Varsa `Firecrawl:design` skill'ini yükle: siteden DESIGN.md (token, düzen, bileşen) çıkarır. Yoksa `firecrawl_scrape` ile `formats: ["branding", "screenshot", "html"]`; o da yoksa tarayıcıyla gez ve ekran görüntüsü al.
 - Mobil için 390 px genişlikte de ekran görüntüsü al.
 - Ekran görüntüsü verildiyse doğrudan ondan çalış; ölçüleri piksel olarak tahmin et ve `~` ile işaretle.
