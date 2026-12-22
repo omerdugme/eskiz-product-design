@@ -32,7 +32,7 @@ Ekran listesi yoksa önce akışı 1 satırlık bir şemayla yaz (`Giriş → Li
    - Listeler: gerçekçi Türkçe veri (8–15 kayıt), uzun isim ve boş liste varyantı.
    - Yükleme: 600–1200 ms sahte gecikme, skeleton ya da ilerleme göstergesi.
    - Para `₺1.250,00`, tarih `24.10.2026`, saat `14:30`.
-5. **Etkileşim ve animasyon.** `emil-design-eng` kurallarıyla: yalnızca anlam taşıyan geçişler, 150–300 ms, ease-out; `prefers-reduced-motion` desteği. Dokunma geri bildirimi (pressed durumu) her tıklanabilir öğede. Gerekiyorsa Lottie JSON ile ikon/başarı animasyonu.
+5. **Etkileşim ve animasyon.** `emil-design-eng` kurallarıyla: yalnızca anlam taşıyan geçişler, 150–300 ms, ease-out; `prefers-reduced-motion` desteği. Dokunma geri bildirimi (pressed durumu) her tıklanabilir öğede. Gerekiyorsa Lottie JSON ile ikon/başarı animasyonu. Mobil prototipte bir etkileşimin (dokunma, kaydırma, sürükleme, carousel, sheet) nasıl hissettirmesi gerektiğinden emin değilsen [open-ui](https://github.com/21ar/open-ui)'da gerçek uygulamalardan kayıtlara bak: `AI.md` ve `guides/index.json` ile örneği bul, kaydın `DESIGN.md`'sindeki davranışı uyarla. Lisansı belirtilmemiş: yalnızca referans, kayıtları teslime koyma.
 6. **Durum paneli.** Sağ üstte küçük, katlanabilir bir "Durumlar" menüsü: test eden kişi boş/hata/yükleniyor durumlarına ve ekranlara doğrudan atlayabilsin.
 7. **Kontrol et.** Ana akışı baştan sona tıkla; her durum açılıyor mu, konsol hatası var mı, dokunma alanları 44×44 mü, metin kontrastı 4.5:1 mi. Yüzey detayları için `make-interfaces-feel-better`.
 8. **Teslim.** Prototipi artifact olarak yayınla (sağda açılır, linkle paylaşılır). Sohbette 2–3 satır: ne çalışıyor, hangi durumlar var, test edilecek kritik nokta.

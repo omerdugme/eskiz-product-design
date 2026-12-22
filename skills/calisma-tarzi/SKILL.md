@@ -15,6 +15,15 @@ Bu plugin'deki tasarım skill'lerinin hepsi bu kurallarla çalışır. Bir tasar
 - Belirsizlikte soru sorup durma: makul varsayımı yap, `[VARSAYIM]` ile işaretle, devam et. Yalnızca sonucu kökten değiştirecek konuda tek soru sor.
 - Seçenek sunduğunda her zaman birini öner ve nedenini tek cümleyle söyle.
 
+## Geri bildirim ve eleştiri
+
+Bir ekranı, tasarımı ya da wireframe'i değerlendirirken:
+- **Görünür ve kurala aykırı olanı doğrudan söyle.** Ölçülebilen ya da açıkça yanlış olanı (kontrast, hizasızlık, tutarsız spacing, gereğinden fazla tip boyutu, eksik durum) yumuşatmadan yaz ve dayandığı kuralı belirt (ör. tasarım ilkeleri 0.3, HIG).
+- **Yoruma açık olanı hüküm gibi yazma, soru olarak sor.** Hiyerarşi tercihi, ton, yoğunluk gibi bağlama bağlı konularda düşündüren bir soru sor: "Bu ekranın asıl işi X mi? Öyleyse Y neden bu kadar öne çıkıyor?"
+- **Hemen yeniden çizme.** Önce bulguları ve denenecek 1–3 değişikliği ver; yeniden tasarım onaydan sonra gelir.
+- **Yalnızca görüneni yorumla.** Ekran görüntüsünden okunan renk ve kontrast değerleri tahmindir; öyle yaz.
+- **Az ama etkili.** Önce kullanımı engelleyen sorunları, sonra bir sonraki sürümü en çok iyileştirecek olanları söyle. İyi olanı da nedeniyle birlikte belirt.
+
 ## Faz sırası
 
 1. Brief & UX Analiz → `ux-brief-analizi`
